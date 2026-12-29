@@ -1,4 +1,4 @@
-import type {Message} from "./types"
+import type { Message } from "./types"
 
 const STORAGE_KEY = "guestbook-messages"
 // Save
@@ -26,7 +26,7 @@ export function load(): Message[] {
     }
 }
 
-function isMessage(value:unknown): value is Message {
+function isMessage(value: unknown): value is Message {
     return typeof value === "object" && value !== null
     && "id" in value && typeof value.id === "string"
     && "name" in value && typeof value.name === "string"

@@ -1,6 +1,6 @@
 import { addMessage } from "./messageService.js";
 import { renderMessages } from "./render.js";
-import {form, formError, messageInput, nameInput} from "./Dom.js"
+import { form, formError, messageInput, nameInput } from "./Dom.js"
 
 export function initializeEvents(): void {
     form.addEventListener("submit", handleSubmit);

@@ -1,4 +1,4 @@
-import type {Message} from "./types.js"
+import type { Message } from "./types.js"
 import { emptyState, entryCount, entryList } from "./Dom.js"
 import { getMessages, removeMessage } from "./messageService.js"
 
